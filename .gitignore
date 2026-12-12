@@ -1,0 +1,8 @@
+node_modules/
+build/
+fonts/
+assets/
+footage_src/
+videos/
+reviews/
+*.mp4

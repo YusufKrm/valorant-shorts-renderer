@@ -1,0 +1,23 @@
+{
+  "name": "shorts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/inter-tight": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "msedge-tts": "^2.1.1"
+  }
+}
